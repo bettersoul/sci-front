@@ -1,0 +1,70 @@
+/**
+ * 主题变量定义
+ * 明亮模式和暗色模式
+ */
+
+:root {
+  /* === 主色调 === */
+  --primary-color: #1a5490;        /* 深蓝 */
+  --primary-light: #2d6ba8;        /* 浅蓝 */
+  --primary-dark: #0f3a6c;         /* 更深蓝 */
+
+  /* === 辅助色 === */
+  --success-color: #52c41a;        /* 成功 - 绿色 */
+  --warning-color: #faad14;        /* 警告 - 橙色 */
+  --error-color: #ff4d4f;          /* 错误 - 红色 */
+  --info-color: #1890ff;           /* 信息 - 蓝色 */
+
+  /* === 中性色 - 明亮模式 === */
+  --text-primary: #1f2937;         /* 主要文本 */
+  --text-secondary: #6b7280;       /* 次要文本 */
+  --text-disabled: #9ca3af;        /* 禁用文本 */
+  --text-inverse: #ffffff;         /* 反色文本 */
+
+  --bg-primary: #ffffff;           /* 主要背景 */
+  --bg-secondary: #f9fafb;         /* 次要背景 */
+  --bg-tertiary: #f3f4f6;          /* 第三背景 */
+  --bg-disabled: #e5e7eb;         /* 禁用背景 */
+
+  --border-primary: #d1d5db;       /* 主要边框 */
+  --border-secondary: #e5e7eb;     /* 次要边框 */
+  --border-light: #f3f4f6;         /* 浅色边框 */
+
+  /* === 阴影 === */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+  /* === 圆角 === */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  /* === 过渡 === */
+  --transition-base: all 0.3s ease;
+  --transition-fast: all 0.15s ease;
+}
+
+/* === 暗色模式 === */
+.dark {
+  /* 中性色 - 暗色模式 */
+  --text-primary: #f9fafb;
+  --text-secondary: #d1d5db;
+  --text-disabled: #6b7280;
+  --text-inverse: #1f2937;
+
+  --bg-primary: #1f2937;
+  --bg-secondary: #111827;
+  --bg-tertiary: #374151;
+  --bg-disabled: #4b5563;
+
+  --border-primary: #4b5563;
+  --border-secondary: #374151;
+  --border-light: #1f2937;
+
+  /* 阴影 - 暗色模式 */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.4);
+}
